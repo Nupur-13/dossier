@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-11-30",
+    "items": [
+      {
+        "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Abby Choi Case Reflects a Wider History of Violence in Hong Kong",
+        "url": "https://thediplomat.com/2026/11/the-abby-choi-case-reflects-a-wider-history-of-violence-in-hong-kong/",
+        "category": "hist"
+      },
+      {
+        "headline": "What Spain's election means for Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Taiwan Needs to Build Its Drone Arsenal Before a War Starts",
+        "url": "https://thediplomat.com/2026/12/taiwan-needs-to-build-its-drone-arsenal-before-a-war-starts/",
+        "category": "ind"
+      },
+      {
+        "headline": "Gift Horses from the Ottoman Sultan",
+        "url": "https://www.historytoday.com/archive/history-matters/gift-horses-ottoman-sultan",
+        "category": "hist"
+      },
+      {
+        "headline": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Should I fix my energy bill? Four things to consider as prices soar",
+        "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Trump's AI rebrand causes 'unprecedented' demand for Slovenian website names",
         "url": "https://www.bbc.co.uk/news/articles/cqx2z23xj555o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-09-30",
-    "items": [
-      {
-        "headline": "Execution of US murderer Christa Pike halted shortly before it was due to happen",
-        "url": "https://www.bbc.co.uk/news/articles/cw20vxxn876no?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Russia launches largest attack on Ukraine energy infrastructure since spring",
-        "url": "https://www.bbc.co.uk/news/articles/ckjw5jx2l393o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "US forces exiting Iraq after 2 decades, leaving opening for Iran",
-        "url": "https://www.defensenews.com/news/your-military/2026/09/29/us-forces-exiting-iraq-after-2-decades-leaving-opening-for-iran/",
-        "category": "hist"
-      },
-      {
-        "headline": "Last UK and US troops leave Iraq as anti-Islamic State mission ends",
-        "url": "https://www.bbc.co.uk/news/articles/c65ym1dyn92mo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Chinese AI tool told researchers how to make bioweapons",
-        "url": "https://www.bbc.co.uk/news/articles/cmrergq3j7lgo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "US forces exiting Iraq after 2 decades, leaving opening for Iran",
-        "url": "https://www.defensenews.com/news/your-military/2026/09/29/us-forces-exiting-iraq-after-2-decades-leaving-opening-for-iran/",
-        "category": "hist"
-      },
-      {
-        "headline": "Ethiopia fighting escalates in Tigray killing 52 civilians, medic tells the BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c6grveejg1e2o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Africa's richest man launches Kenya oil refinery despite land protests",
-        "url": "https://www.bbc.co.uk/news/articles/cmkg8dpwy25po?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
