@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "headline": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "In the US Debate on Tariffs, Workers’ Rights Would Like a Word",
+        "url": "https://thediplomat.com/2026/12/in-the-us-debate-on-tariffs-workers-rights-would-like-a-word/",
+        "category": "ind"
+      },
+      {
+        "headline": "Why Sheikh Mujibur Rahman&#8217;s Legacy Is Alive",
+        "url": "https://thediplomat.com/2026/12/why-sheikh-mujibur-rahmans-legacy-is-alive/",
+        "category": "hist"
+      },
+      {
+        "headline": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+        "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Gift Horses from the Ottoman Sultan",
+        "url": "https://www.historytoday.com/archive/history-matters/gift-horses-ottoman-sultan",
+        "category": "hist"
+      },
+      {
+        "headline": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Oil Is Again Flowing Out of Hormuz",
         "url": "https://foreignpolicy.com/2026/10/01/oil-strait-hormuz-iran-trump-war-gulf-gas-diesel-prices/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-01",
-    "items": [
-      {
-        "headline": "Tennessee halts executions after Christa Pike survives two lethal injection attempts",
-        "url": "https://www.bbc.co.uk/news/articles/cmn4540d4z87o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Western militaries are undermining Ukraine’s defence, experts say",
-        "url": "https://www.aljazeera.com/news/2026/10/1/western-militaries-are-undermining-ukraines-defence-experts-say?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Taiwan Can’t Fight Beijing’s History War While Erasing Its Own ROC Legacy",
-        "url": "https://thediplomat.com/2026/10/taiwan-cant-fight-beijings-history-war-while-erasing-its-own-roc-legacy/",
-        "category": "hist"
-      },
-      {
-        "headline": "What happened in the failed execution of Christa Pike - and what next?",
-        "url": "https://www.bbc.co.uk/news/articles/ckge4eql4q7eo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "AI boom could trigger market shocks, Bank of England boss warns",
-        "url": "https://www.bbc.co.uk/news/articles/cv8e30enrkxyo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "US forces exiting Iraq after 2 decades, leaving opening for Iran",
-        "url": "https://www.defensenews.com/news/your-military/2026/09/29/us-forces-exiting-iraq-after-2-decades-leaving-opening-for-iran/",
-        "category": "hist"
-      },
-      {
-        "headline": "Netanyahu says flight attacker 'underwent Islamist radical indoctrination'",
-        "url": "https://www.bbc.co.uk/news/articles/crje8edqyej9o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Trump's AI rebrand causes 'unprecedented' demand for Slovenian website names",
-        "url": "https://www.bbc.co.uk/news/articles/cqx2z23xj555o?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
