@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-03",
+    "items": [
+      {
+        "headline": "Tech companies issue urgent call for advanced security over AI threat",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Who Pays for Safe Heating in Uzbekistan’s Energy Transition?",
+        "url": "https://thediplomat.com/2026/12/who-pays-for-safe-heating-in-uzbekistans-energy-transition/",
+        "category": "ind"
+      },
+      {
+        "headline": "The Remains of Greenland’s Medieval Danes",
+        "url": "https://www.historytoday.com/archive/history-matters/remains-greenlands-medieval-danes",
+        "category": "hist"
+      },
+      {
+        "headline": "Record-breaking El Niño pushes global temperatures to new heights",
+        "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "In the US Debate on Tariffs, Workers’ Rights Would Like a Word",
+        "url": "https://thediplomat.com/2026/12/in-the-us-debate-on-tariffs-workers-rights-would-like-a-word/",
+        "category": "ind"
+      },
+      {
+        "headline": "Gift Horses from the Ottoman Sultan",
+        "url": "https://www.historytoday.com/archive/history-matters/gift-horses-ottoman-sultan",
+        "category": "hist"
+      },
+      {
+        "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Electricity grid operator boss resigns as government backs change in leadership",
+        "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "G7 to release millions of barrels of oil and diesel after Trump threat",
         "url": "https://www.bbc.co.uk/news/articles/ck87zg8jnwngo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-02",
-    "items": [
-      {
-        "headline": "Riot police clash with students as education protests rage in France",
-        "url": "https://www.bbc.co.uk/news/articles/ck3r5dxxwqzpo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "G7 announces oil reserve release, as Trump hails Europe diesel deal",
-        "url": "https://www.aljazeera.com/news/2026/10/2/trump-says-europe-agrees-to-release-massive-amount-diesel-stockpile?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Taiwan Can’t Fight Beijing’s History War While Erasing Its Own ROC Legacy",
-        "url": "https://thediplomat.com/2026/10/taiwan-cant-fight-beijings-history-war-while-erasing-its-own-roc-legacy/",
-        "category": "hist"
-      },
-      {
-        "headline": "Woman at centre of Cornell rape inquiry was 'failed' by officials, says New York governor",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg04718lr9o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "How China Managed the Oil Shock",
-        "url": "https://foreignpolicy.com/2026/10/02/china-oil-reserves-refiners-energy-crisis-coal-petrochemicals/",
-        "category": "ind"
-      },
-      {
-        "headline": "Selling Horse Meat to the Victorians",
-        "url": "https://www.historytoday.com/archive/history-matters/selling-horse-meat-victorians",
-        "category": "hist"
-      },
-      {
-        "headline": "Cornell students gather to voice anger over alleged gang rape",
-        "url": "https://www.bbc.co.uk/news/articles/cm0e3ed1er1yo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Oil Is Again Flowing Out of Hormuz",
-        "url": "https://foreignpolicy.com/2026/10/01/oil-strait-hormuz-iran-trump-war-gulf-gas-diesel-prices/",
         "category": "ind"
       }
     ]
