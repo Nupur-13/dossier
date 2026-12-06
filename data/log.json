@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-06",
+    "items": [
+      {
+        "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Business secretary warns against laws to slow AI development",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Remains of Greenland’s Medieval Danes",
+        "url": "https://www.historytoday.com/archive/history-matters/remains-greenlands-medieval-danes",
+        "category": "hist"
+      },
+      {
+        "headline": "Hamas military chief killed in overnight Gaza strike",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Do you need a back-up bank account? Why millions of people already have one",
+        "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Ex-bankers jailed for rigging rates have convictions quashed",
         "url": "https://www.bbc.co.uk/news/articles/cm4g175e8163o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-06",
-    "items": [
-      {
-        "headline": "Former German spy chief arrested for espionage and treason",
-        "url": "https://www.bbc.co.uk/news/articles/c58jzyer1kr0o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Ship sinks and crew missing after Black Sea drone attack",
-        "url": "https://www.bbc.co.uk/news/articles/c8ly0v5r602eo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Millais, Bubbles, and the Copyright Act",
-        "url": "https://www.historytoday.com/archive/history-matters/millais-bubbles-and-copyright-act",
-        "category": "hist"
-      },
-      {
-        "headline": "White House defends Trump comment to let Iran 'take out' LA and San Diego",
-        "url": "https://www.bbc.co.uk/news/articles/c6r7yn8pknyxo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Ship sinks off Bulgaria after drone attack in Black Sea",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/10/6/ship-sinks-off-bulgaria-after-drone-attack-in-black-sea?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Selling Horse Meat to the Victorians",
-        "url": "https://www.historytoday.com/archive/history-matters/selling-horse-meat-victorians",
-        "category": "hist"
-      },
-      {
-        "headline": "Lawyer for one of Cornell 7 calls for special prosecutor to be removed over previous comments",
-        "url": "https://www.bbc.co.uk/news/articles/c9p8gxygvpg6o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Bulgaria searches for missing crew after drones hit two ships in Black Sea",
-        "url": "https://www.aljazeera.com/news/2026/10/6/bulgaria-says-two-commercial-vessels-were-hit-in-drone-attack-in-its-waters?traffic_source=rss",
         "category": "ind"
       }
     ]
