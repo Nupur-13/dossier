@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-10",
+    "items": [
+      {
+        "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "One killed in drone attack that Colombian president says targeted him",
+        "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "The Case for Chip Controls",
+        "url": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/",
+        "category": "ind"
+      },
+      {
+        "headline": "The Remains of Greenland’s Medieval Danes",
+        "url": "https://www.historytoday.com/archive/history-matters/remains-greenlands-medieval-danes",
+        "category": "hist"
+      },
+      {
+        "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "The Afghan Taliban’s Growing Drone War Against Pakistan",
         "url": "https://thediplomat.com/2026/10/the-afghan-talibans-growing-drone-war-against-pakistan/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-08",
-    "items": [
-      {
-        "headline": "Russian strike on buses kills at least 30, say officials, as deadly attacks on Ukraine surge",
-        "url": "https://www.bbc.co.uk/news/articles/c875pwq134l3o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "The Afghan Taliban’s Growing Drone War Against Pakistan",
-        "url": "https://thediplomat.com/2026/10/the-afghan-talibans-growing-drone-war-against-pakistan/",
-        "category": "ind"
-      },
-      {
-        "headline": "From Military Base to Pax Silica: Clark and Capas in Philippine History",
-        "url": "https://thediplomat.com/2026/10/from-military-base-to-pax-silica-clark-and-capas-in-philippine-history/",
-        "category": "hist"
-      },
-      {
-        "headline": "Christa Pike now walking after failed US execution, lawyer tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c60rln74yzvxo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Asos hackers took more personal details than first revealed, BBC finds",
-        "url": "https://www.bbc.co.uk/news/articles/c3zxjdw5ywgpo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Venezuela's ex-leader Nicolás Maduro charged with conspiracy to commit torture",
-        "url": "https://www.bbc.co.uk/news/articles/c5pvgn7xvxpzo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "We spent thousands on a Tui river cruise but ended up on coach trips",
-        "url": "https://www.bbc.co.uk/news/articles/cq62j2lzlnm8o?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
