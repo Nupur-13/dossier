@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "US, South Korea agree to resume nuclear submarine and fuel talks",
+        "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+        "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "North Korea Fires Ballistic Missiles a Week After Kim’s China Trip",
+        "url": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "India’s Energy Transition Is Complicated, But Progressing",
         "url": "https://thediplomat.com/2026/10/indias-energy-transition-is-complicated-but-progressing/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-09",
-    "items": [
-      {
-        "headline": "US unveils sanctions on ICC in move court condems as 'assault on rule of law'",
-        "url": "https://www.bbc.co.uk/news/articles/cj20vkkx3rdvo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "India’s Energy Transition Is Complicated, But Progressing",
-        "url": "https://thediplomat.com/2026/10/indias-energy-transition-is-complicated-but-progressing/",
-        "category": "ind"
-      },
-      {
-        "headline": "Century-old houses getting new life at Fort Bragg",
-        "url": "https://www.defensenews.com/news/your-army/2026/10/08/century-old-houses-getting-new-life-at-fort-bragg/",
-        "category": "hist"
-      },
-      {
-        "headline": "Navi Pillay, former UN human rights chief, wins Nobel Peace Prize",
-        "url": "https://www.bbc.co.uk/news/articles/cm9wz5kng0x1o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "US Has Opened Direct Talks With Myanmar Government, Report Claims",
-        "url": "https://thediplomat.com/2026/10/us-has-opened-direct-talks-with-myanmar-government-report-claims/",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Firing squad execution to be livestreamed, Pentagon says",
-        "url": "https://www.bbc.co.uk/news/articles/cmy0r96xygx6o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "The Afghan Taliban’s Growing Drone War Against Pakistan",
-        "url": "https://thediplomat.com/2026/10/the-afghan-talibans-growing-drone-war-against-pakistan/",
         "category": "ind"
       }
     ]
