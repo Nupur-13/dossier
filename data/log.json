@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+        "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "500 applications and no luck: A top student's battle to find a job in China",
+        "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "The Chip Cloud Over Trump and Xi",
+        "url": "https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Cuba forges ahead with renewable energy plans amid US oil blockade",
         "url": "https://www.aljazeera.com/economy/2026/10/12/cuba-forges-ahead-with-renewable-energy-plans-amid-us-oil-blockade?traffic_source=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-11",
-    "items": [
-      {
-        "headline": "Ukraine strikes Yandex data centre in third attack on Russian tech giant",
-        "url": "https://www.bbc.co.uk/news/articles/cw0k0g57mk3zo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Trump says Ukraine and Russia agree to ‘energy ceasefire’",
-        "url": "https://www.aljazeera.com/news/2026/10/11/trump-says-ukraine-russia-agree-to-energy-ceasefire-2?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Arnold Toynbee’s Chinese Century",
-        "url": "https://foreignpolicy.com/2026/10/09/china-history-decline-toynbee-spengler/",
-        "category": "hist"
-      },
-      {
-        "headline": "Pope Leo to have surgery after lump found on lung",
-        "url": "https://www.bbc.co.uk/news/articles/c6m2dnngvw8xo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Why are Houthi missiles breaking through Saudi Arabia’s air defences?",
-        "url": "https://www.aljazeera.com/news/2026/10/11/why-are-houthi-missiles-breaking-through-saudi-arabias-air-defences?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Century-old houses getting new life at Fort Bragg",
-        "url": "https://www.defensenews.com/news/your-army/2026/10/08/century-old-houses-getting-new-life-at-fort-bragg/",
-        "category": "hist"
-      },
-      {
-        "headline": "Homes and bridges swept away as fresh floods hit Nepal",
-        "url": "https://www.bbc.co.uk/news/articles/ck86zppejjw3o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Indonesia&#8217;s Energy Investment Potential",
-        "url": "https://thediplomat.com/2026/10/indonesias-energy-investment-potential/",
         "category": "ind"
       }
     ]
