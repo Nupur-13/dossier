@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-15",
+    "items": [
+      {
+        "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "US signs trade deals with Vietnam and India at G20",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "Diplomacy and Trump branding collide at G20 summit",
+        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Rising Fed Rates and Oil Prices Are a Pincer on Developing Asia",
+        "url": "https://thediplomat.com/2026/12/rising-fed-rates-and-oil-prices-are-a-pincer-on-developing-asia/",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "Hope and anguish as Indian miners remain trapped since Sunday",
+        "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Car finance compensation scheme abandoned after watchdog errors",
+        "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Faisal Islam: What surprise praise for UK economy tells us about the Budget",
         "url": "https://www.bbc.co.uk/news/articles/cx30eq0vyed4o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-13",
-    "items": [
-      {
-        "headline": "Russia's offensive ability is broken, Kyiv's former top general tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/c9y7lgg2vdggo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Bulgaria summons Russian ambassador after ship sinks in Black Sea drone attack",
-        "url": "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Arnold Toynbee’s Chinese Century",
-        "url": "https://foreignpolicy.com/2026/10/09/china-history-decline-toynbee-spengler/",
-        "category": "hist"
-      },
-      {
-        "headline": "Horrified witnesses recount fatal rollercoaster incident at Six Flags",
-        "url": "https://www.bbc.co.uk/news/articles/c6n4ejx8x1z7o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "The United States Has an Industrial Problem in the Indo-Pacific",
-        "url": "https://thediplomat.com/2026/10/the-united-states-has-an-industrial-problem-in-the-indo-pacific/",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Breaking Bad actor RJ Mitte dies aged 34",
-        "url": "https://www.bbc.co.uk/news/articles/cmn045en7d88o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Three things we've learnt about the UK economy from the IMF",
-        "url": "https://www.bbc.co.uk/news/articles/cmly05l1g15yo?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
