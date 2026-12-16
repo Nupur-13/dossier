@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-16",
+    "items": [
+      {
+        "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Tesco plans grocery deliveries by drone",
+        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "‘Boiling point’: Why students are protesting against Albania’s Edi Rama",
         "url": "https://www.aljazeera.com/news/2026/10/15/boiling-point-why-students-are-protesting-against-albanias-edi-rama?traffic_source=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-14",
-    "items": [
-      {
-        "headline": "Starlink restrictions in Ukraine war linked to political situation, Zelensky aide says",
-        "url": "https://www.bbc.co.uk/news/articles/cm2d6e62p49do?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Law of the Sea comes to life in the hunt for sanctioned Russian oil",
-        "url": "https://www.aljazeera.com/news/2026/10/14/law-of-the-sea-comes-to-life-in-the-hunt-for-sanctioned-russian-oil?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Mauritius reels from worst riots in decades after woman shot by police",
-        "url": "https://www.bbc.co.uk/news/articles/cm4g1rnj5qweo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "hist"
-      },
-      {
-        "headline": "Pope walking and recovering 'as expected' after surgery, doctors say",
-        "url": "https://www.bbc.co.uk/news/articles/cwx28r0zvm6lo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Drones and Missiles Are Rewriting the Military Balance on the Korean Peninsula",
-        "url": "https://thediplomat.com/2026/10/drones-and-missiles-are-rewriting-the-military-balance-on-the-korean-peninsula/",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "US inflation rises more than expected - here's what is happening with prices",
-        "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Faisal Islam: What surprise praise for UK economy tells us about the Budget",
-        "url": "https://www.bbc.co.uk/news/articles/cx30eq0vyed4o?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
