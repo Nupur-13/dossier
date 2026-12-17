@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-17",
+    "items": [
+      {
+        "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+        "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Trump and Modi Announce ‘Interim’ Trade Deal",
+        "url": "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "India Redraws Its Energy Map Beyond Hormuz",
+        "url": "https://thediplomat.com/2026/12/india-redraws-its-energy-map-beyond-hormuz/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "The Radioactive Ore That Could Break China’s Grip on Rare Earths",
         "url": "https://foreignpolicy.com/2026/10/15/monazite-china-rare-earths-radioactive/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-15",
-    "items": [
-      {
-        "headline": "Trump calls off livestream for Fort Hood shooter's execution by firing squad",
-        "url": "https://www.bbc.co.uk/news/articles/crx23qlnj27qo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Russia accuses Ukraine of attacking oil refinery after Zelensky says strikes to resume",
-        "url": "https://www.bbc.co.uk/news/articles/cqwyrnwd9dw1o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "At least 33 pupils and teacher killed after school roof collapses in Pakistan",
-        "url": "https://www.bbc.co.uk/news/articles/cked326llddgo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Seven crew missing after drone attack leaves tanker ablaze off Romania's coast",
-        "url": "https://www.bbc.co.uk/news/articles/c60qkgpp592yo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Two dead in Istanbul after heaviest rainfall in 84 years, governor says",
-        "url": "https://www.bbc.co.uk/news/articles/cq398x7j1lrwo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "‘Boiling point’: Why students are protesting against Albania’s Edi Rama",
-        "url": "https://www.aljazeera.com/news/2026/10/15/boiling-point-why-students-are-protesting-against-albanias-edi-rama?traffic_source=rss",
         "category": "ind"
       }
     ]
