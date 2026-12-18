@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-18",
+    "items": [
+      {
+        "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "Justin Timberlake tells documentary he was abused as a toddler",
+        "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "All Ukraine Wants for Christmas Is Weapons",
+        "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "German states back commission to assess possible ban on far-right AfD",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Anas Alhajji on the Three Seas Crisis and the Race for Energy Dominance",
         "url": "https://thediplomat.com/2026/10/anas-alhajji-on-the-three-seas-crisis-and-the-race-for-energy-dominance/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-16",
-    "items": [
-      {
-        "headline": "Zelensky says Ukraine has right to defend itself after Trump calls latest strikes a 'disgrace'",
-        "url": "https://www.bbc.co.uk/news/articles/c58jz174w89ro?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Ship attack reports near Hormuz reach record high as oil exports slow",
-        "url": "https://www.bbc.co.uk/news/articles/cmde8dpg8g0no?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Palestinians and US journalist injured by Israeli settlers in West Bank harvest attack",
-        "url": "https://www.bbc.co.uk/news/articles/c65ynk7212vqo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Ukraine Resumes Strikes on Russian Oil Refineries",
-        "url": "https://foreignpolicy.com/2026/10/15/ukraine-strikes-russia-oil-refineries-zelensky-trump-starlink-energy-cease-fire/",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Pope pictured for first time since surgery and cancer diagnosis",
-        "url": "https://www.bbc.co.uk/news/articles/cw146ej00yn7o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "The Radioactive Ore That Could Break China’s Grip on Rare Earths",
-        "url": "https://foreignpolicy.com/2026/10/15/monazite-china-rare-earths-radioactive/",
         "category": "ind"
       }
     ]
