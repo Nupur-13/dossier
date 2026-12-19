@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-19",
+    "items": [
+      {
+        "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+        "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Why China Banned the ‘1644 View of History’",
+        "url": "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/",
+        "category": "hist"
+      },
+      {
+        "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "All Ukraine Wants for Christmas Is Weapons",
+        "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/",
+        "category": "ind"
+      },
+      {
+        "headline": "From a $190 Million Vincent van Gogh Painting to a 535-Pound Fish, These Objects Shattered Auction Records in 2026",
+        "url": "https://www.smithsonianmag.com/history/from-a-190-million-vincent-van-gogh-painting-to-a-535-pound-fish-these-objects-shattered-auction-records-in-2026-180990005/",
+        "category": "hist"
+      },
+      {
+        "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "url": "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Clean Energy Must Avoid the Mistake of Overdependence",
         "url": "https://thediplomat.com/2026/10/clean-energy-must-avoid-the-mistake-of-overdependence/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-17",
-    "items": [
-      {
-        "headline": "Trump waives several Russia sanctions as row with Zelensky intensifies",
-        "url": "https://www.bbc.co.uk/news/articles/cxr5yvzv7rp0o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Clean Energy Must Avoid the Mistake of Overdependence",
-        "url": "https://thediplomat.com/2026/10/clean-energy-must-avoid-the-mistake-of-overdependence/",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Oregon teacher fought school attacker before armed dad shot suspect 'multiple times'",
-        "url": "https://www.bbc.co.uk/news/articles/cv98zw1k8kp3o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "China’s Rare Earth Strategy and the Future of the South China Sea",
-        "url": "https://thediplomat.com/2026/10/chinas-rare-earth-strategy-and-the-future-of-the-south-china-sea/",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Three men jailed for 158 years each for murdering Australian and US surfers in Mexico",
-        "url": "https://www.bbc.co.uk/news/articles/c3kgqjkzw29wo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Anas Alhajji on the Three Seas Crisis and the Race for Energy Dominance",
-        "url": "https://thediplomat.com/2026/10/anas-alhajji-on-the-three-seas-crisis-and-the-race-for-energy-dominance/",
         "category": "ind"
       }
     ]
