@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-20",
+    "items": [
+      {
+        "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Serbia seeks international help to investigate factory explosion",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
+        "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Fire kills furniture factory workers in India",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Why China Banned the ‘1644 View of History’",
+        "url": "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/",
+        "category": "hist"
+      },
+      {
+        "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "All Ukraine Wants for Christmas Is Weapons",
+        "url": "https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Vinted blocks French looters listing stolen goods for sale",
         "url": "https://www.bbc.co.uk/news/articles/cm8xzrljv72ro?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-18",
-    "items": [
-      {
-        "headline": "Burnt out cars and shattered glass on Paris streets after protests turn to riots and looting",
-        "url": "https://www.bbc.co.uk/news/articles/c574pdzl0k4no?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Oil facilities hit in deadly overnight attack on St Petersburg",
-        "url": "https://www.bbc.co.uk/news/articles/c3eweygrjzd7o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Was ancient India the world’s forgotten superpower?",
-        "url": "https://www.aljazeera.com/video/deja-vu-2/2026/10/18/was-ancient-india-the-worlds-forgotten-superpower?traffic_source=rss",
-        "category": "hist"
-      },
-      {
-        "headline": "A wave of homemade, synthetic drugs sweeps US and deepens crisis",
-        "url": "https://www.bbc.co.uk/news/articles/cmx2wvyv5j17o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Sudan army accused of drone strike on livestock market",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/10/18/sudan-army-accused-of-drone-strike-on-livestock-market?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "European diplomats attacked by Israeli settlers in West Bank",
-        "url": "https://www.bbc.co.uk/news/articles/c962ydpmjm3zo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Clean Energy Must Avoid the Mistake of Overdependence",
-        "url": "https://thediplomat.com/2026/10/clean-energy-must-avoid-the-mistake-of-overdependence/",
         "category": "ind"
       }
     ]
