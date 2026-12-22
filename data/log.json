@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "China and EU criticise US move to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Power of Gossip in Ancient Rome",
+        "url": "https://www.historytoday.com/archive/history-matters/power-gossip-ancient-rome",
+        "category": "hist"
+      },
+      {
+        "headline": "Six members of Maradona's medical team guilty of contributing to his death",
+        "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Iran blames US for deadly drone strike in Iraq",
+        "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "The Great War’s Cold Front",
+        "url": "https://www.historytoday.com/archive/history-matters/great-wars-cold-front",
+        "category": "hist"
+      },
+      {
+        "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+        "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Japan Has Considered Nuclear-Powered Submarines Since 1958. Why Has It Never Built One?",
         "url": "https://thediplomat.com/2026/10/japan-has-considered-nuclear-powered-submarines-since-1958-why-has-it-never-built-one/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-20",
-    "items": [
-      {
-        "headline": "Zelensky and US envoys holding Oslo talks as Rubio denies withholding intelligence",
-        "url": "https://www.bbc.co.uk/news/articles/ck9qzn193lrlo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Sudan army drones hit mourners and fuel market killing more than 200 people, sources say",
-        "url": "https://www.bbc.co.uk/news/articles/cr3el70jz1nqo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Suspect arrested after historic town hall set alight - French media",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yn5e8mezvo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "hist"
-      },
-      {
-        "headline": "Marseille braces for more unrest after protests give way to 'apocalyptic' disorder",
-        "url": "https://www.bbc.co.uk/news/articles/cm5ynkk570pno?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Paddy Power cuts 1,400 jobs and blames betting tax rises",
-        "url": "https://www.bbc.co.uk/news/articles/cqzrdpkm3g84o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Celebrating Fela Kuti’s legacy and the global rise of Afrobeats",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/10/20/celebrating-fela-kutis-legacy-and-the-global-rise-of-afrobeats?traffic_source=rss",
-        "category": "hist"
-      },
-      {
-        "headline": "Man charged with attack on Australian MP as suspect's father says she is family friend",
-        "url": "https://www.bbc.co.uk/news/articles/c678pnn9mpgno?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Union attacks NatWest plans to get workers back to the office",
-        "url": "https://www.bbc.co.uk/news/articles/cmly0qwnlgdvo?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
