@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-23",
+    "items": [
+      {
+        "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+        "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Soviet Bukhara’s Poster Republic",
+        "url": "https://www.historytoday.com/archive/history-matters/soviet-bukharas-poster-republic",
+        "category": "hist"
+      },
+      {
+        "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Pet owners given more information on vet costs as reforms kick in",
+        "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "The Paradox at the Heart of China’s Export Boom",
         "url": "https://foreignpolicy.com/2026/10/21/china-export-trade-economy-artificial-intelligence-trump/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-21",
-    "items": [
-      {
-        "headline": "US citizen Stephen Hubbard freed by Russia as Trump envoy meets Putin",
-        "url": "https://www.bbc.co.uk/news/articles/c6m24l9v3745o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Sudan army drones hit mourners and fuel market killing more than 300 people, sources say",
-        "url": "https://www.bbc.co.uk/news/articles/cr3el70jz1nqo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "The tech helping crack decades-old cold cases",
-        "url": "https://www.bbc.co.uk/news/articles/c370pzdkw77jo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "hist"
-      },
-      {
-        "headline": "Macron accuses foreign leaders of exploiting French riots",
-        "url": "https://www.bbc.co.uk/news/articles/ckjrw044ggxgo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Weapons to Russia, Wigs to China: How North Korea Balances Its Allies",
-        "url": "https://thediplomat.com/2026/10/weapons-to-russia-wigs-to-china-how-north-korea-balances-its-allies/",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Australian MP loses both legs after alleged car attack, husband says",
-        "url": "https://www.bbc.co.uk/news/articles/ckwyqdqxw6d0o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Japan Has Considered Nuclear-Powered Submarines Since 1958. Why Has It Never Built One?",
-        "url": "https://thediplomat.com/2026/10/japan-has-considered-nuclear-powered-submarines-since-1958-why-has-it-never-built-one/",
         "category": "ind"
       }
     ]
