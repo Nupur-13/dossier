@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Can India challenge China’s manufacturing dominance?",
+        "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Snowballing Violence in Ottoman Istanbul",
+        "url": "https://www.historytoday.com/archive/history-matters/snowballing-violence-ottoman-istanbul",
+        "category": "hist"
+      },
+      {
+        "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Why Anger Boiled Over in Europe This Year",
+        "url": "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Philippine Energy Security Could Determine the Outcome of a Taiwan Contingency",
         "url": "https://thediplomat.com/2026/10/philippine-energy-security-could-determine-the-outcome-of-a-taiwan-contingency/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-22",
-    "items": [
-      {
-        "headline": "Police investigate Married at First Sight Australia after 'inappropriate' allegations",
-        "url": "https://www.bbc.co.uk/news/articles/cry83vyw3y4lo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Two killed in Houthi attack on airport in eastern Saudi Arabia, authorities say",
-        "url": "https://www.bbc.co.uk/news/articles/cqwy71ww156ro?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "At least four dead after storm brings flooding to southern France",
-        "url": "https://www.bbc.co.uk/news/articles/cm5ynl4v4wgwo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "FIFA’s Infantino made to wait on Asian support as chief coy at AFC session",
-        "url": "https://www.aljazeera.com/sports/2026/10/22/fifas-infantino-made-to-wait-on-asian-support-as-chief-coy-at-afc-session?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "French weekend protests to be limited to union demos only, says Macron",
-        "url": "https://www.bbc.co.uk/news/articles/cvde8g40xx42o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "The Paradox at the Heart of China’s Export Boom",
-        "url": "https://foreignpolicy.com/2026/10/21/china-export-trade-economy-artificial-intelligence-trump/",
         "category": "ind"
       }
     ]
