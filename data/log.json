@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-25",
+    "items": [
+      {
+        "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Finland says it likely shot down an armed Russian cruise missile",
+        "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Snowballing Violence in Ottoman Istanbul",
+        "url": "https://www.historytoday.com/archive/history-matters/snowballing-violence-ottoman-istanbul",
+        "category": "hist"
+      },
+      {
+        "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
+        "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Iran says won’t allow US warships to get close as Trump ponders new attacks",
         "url": "https://www.aljazeera.com/news/2026/10/24/iran-says-wont-allow-us-warships-to-get-close-as-trump-ponders-new-attacks?traffic_source=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-23",
-    "items": [
-      {
-        "headline": "Deadly shooting near Paris investigated as 'crime of terrorism', minister says",
-        "url": "https://www.bbc.co.uk/news/articles/c6ev38dj1g8zo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Oil spill washes up on UAE beaches after tanker strike",
-        "url": "https://www.bbc.co.uk/news/articles/c6rey3n974g5o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Six shot dead by gunmen at church funeral in Jordan, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/ck87zlpzny15o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "China, Djibouti Express ‘Serious Concern’ Over Threats to Red Sea Shipping",
-        "url": "https://thediplomat.com/2026/10/china-djibouti-express-serious-concern-over-threats-to-red-sea-shipping/",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Israeli forces begin demolishing  Palestinian buildings in Hebron after two Israeli soldiers shot dead",
-        "url": "https://www.bbc.co.uk/news/articles/cq4g1p974wxko?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Philippine Energy Security Could Determine the Outcome of a Taiwan Contingency",
-        "url": "https://thediplomat.com/2026/10/philippine-energy-security-could-determine-the-outcome-of-a-taiwan-contingency/",
         "category": "ind"
       }
     ]
