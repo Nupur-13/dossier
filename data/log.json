@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-26",
+    "items": [
+      {
+        "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Hezbollah supporters block Beirut airport road as protests resume",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Snowballing Violence in Ottoman Istanbul",
+        "url": "https://www.historytoday.com/archive/history-matters/snowballing-violence-ottoman-istanbul",
+        "category": "hist"
+      },
+      {
+        "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "The Political Aftermath of This Year’s Energy Shock",
+        "url": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Will a new code end 'rip-off parking charges'?",
         "url": "https://www.bbc.co.uk/news/articles/ckjwe90z56ewo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-24",
-    "items": [
-      {
-        "headline": "Ukraine says Starlink connection 'now stable' after network limits",
-        "url": "https://www.bbc.co.uk/news/articles/cwkg5md14j8go?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "White House lifts tariffs on some Canadian goods as midterm elections loom",
-        "url": "https://www.bbc.co.uk/news/articles/c60qk573yzz8o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Arrest made after fire at Hitler's mountaintop Eagle's Nest retreat",
-        "url": "https://www.bbc.co.uk/news/articles/cr93zwjw1k4qo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "FIFA’s Infantino touts global re-election support amid resignation questions",
-        "url": "https://www.aljazeera.com/sports/2026/10/24/fifas-infantino-touts-global-re-election-support-amid-resignation-questions?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Father who killed Oregon school gunman describes anguish over children he couldn't save",
-        "url": "https://www.bbc.co.uk/news/articles/crgj9ndwvj9jo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Iran says won’t allow US warships to get close as Trump ponders new attacks",
-        "url": "https://www.aljazeera.com/news/2026/10/24/iran-says-wont-allow-us-warships-to-get-close-as-trump-ponders-new-attacks?traffic_source=rss",
         "category": "ind"
       }
     ]
