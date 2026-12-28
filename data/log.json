@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-28",
+    "items": [
+      {
+        "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+        "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Historic Paris BHV department store closes after 170 years",
+        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&amp;at_campaign=rss",
+        "category": "hist"
+      },
+      {
+        "headline": "Serbia's student-led movement declares victory in presidential election",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Snowballing Violence in Ottoman Istanbul",
+        "url": "https://www.historytoday.com/archive/history-matters/snowballing-violence-ottoman-istanbul",
+        "category": "hist"
+      },
+      {
+        "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "I'm a single mum on £41,000 and limit my weekly shop to £40 - it's hard",
         "url": "https://www.bbc.co.uk/news/articles/cmx235r9wr3yo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-26",
-    "items": [
-      {
-        "headline": "Lula wins fourth term in dramatic Brazil election comeback",
-        "url": "https://www.bbc.co.uk/news/articles/ckm23y3mg1yyo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Indonesia Reduces Gas Supply to Singapore, Citing Domestic Energy Needs",
-        "url": "https://thediplomat.com/2026/10/indonesia-reduces-gas-supply-to-singapore-citing-domestic-energy-needs/",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Celebrations in Serbia after veteran ruler Vučić loses election to student-led protest movement",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yn3xlprpmo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Anthropic warns of 'catastrophic risk' to humankind ahead of blockbuster share listing",
-        "url": "https://www.bbc.co.uk/news/articles/cq398p1wd1evo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "After the Aberfan Disaster",
-        "url": "https://www.historytoday.com/archive/history-matters/after-aberfan-disaster",
-        "category": "hist"
-      },
-      {
-        "headline": "Chris Brown given suspended eight-month prison sentence over nightclub attack",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dje4g4d5jo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Healey to shield low-income pensioners from income tax in the Budget",
-        "url": "https://www.bbc.co.uk/news/articles/ck98zp7zeq65o?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
