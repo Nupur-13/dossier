@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-31",
+    "items": [
+      {
+        "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
+        "url": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
+        "category": "hist"
+      },
+      {
+        "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery",
+        "url": "https://www.smithsonianmag.com/history/ten-top-smithsonian-stories-of-2026-from-a-lock-of-thomas-jeffersons-hair-to-a-covid-climate-mystery-180990056/",
+        "category": "hist"
+      },
+      {
+        "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
+        "url": "https://thediplomat.com/2026/12/indonesian-minister-denies-allowing-the-re-export-of-frontier-nvidia-ai-chips/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Can the US Defense Industry Keep Pace with China’s Military Machine?",
         "url": "https://thediplomat.com/2026/10/can-the-u-s-defense-industry-keep-pace-with-chinas-military-machine/",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-29",
-    "items": [
-      {
-        "headline": "Audio reveals exchanges between control centre and drivers before deadly Spain train crash",
-        "url": "https://www.bbc.co.uk/news/articles/cmqxnl312v34o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Russian drone attack on Ukrainian train station kills at least 14, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/c9p8gdlz1p2ko?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "The Tropical Parasites in the Cornish Mine",
-        "url": "https://www.historytoday.com/archive/history-matters/tropical-parasites-cornish-mine",
-        "category": "hist"
-      },
-      {
-        "headline": "Flávio Bolsonaro calls himself 'leader of Brazil' after election loss",
-        "url": "https://www.bbc.co.uk/news/articles/c3x2w4109pj8o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Poundland's future hangs in the balance as chain edges towards collapse",
-        "url": "https://www.bbc.co.uk/news/articles/cqrky1p4dlm7o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Omens from the Thirty Years War",
-        "url": "https://www.historytoday.com/archive/history-matters/omens-thirty-years-war",
-        "category": "hist"
-      },
-      {
-        "headline": "Philippine police obtain warrant to search Thomas Markle's devices",
-        "url": "https://www.bbc.co.uk/news/articles/cm0j06y3pn75o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "'Painful' years ahead, think tanks warn, as living standards set to fall",
-        "url": "https://www.bbc.co.uk/news/articles/c6z7x8214np7o?at_medium=RSS&amp;at_campaign=rss",
         "category": "ind"
       }
     ]
