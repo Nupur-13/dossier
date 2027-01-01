@@ -1,5 +1,50 @@
 [
   {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "A Page in the History Book Kazakhstan Would Have Us Forget",
+        "url": "https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/",
+        "category": "hist"
+      },
+      {
+        "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Cuba relying on China to develop drones, US intel assessment claims",
+        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+        "category": "ind"
+      },
+      {
+        "headline": "Snowballing Violence in Ottoman Istanbul",
+        "url": "https://www.historytoday.com/archive/history-matters/snowballing-violence-ottoman-istanbul",
+        "category": "hist"
+      },
+      {
+        "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+        "category": "geo"
+      },
+      {
+        "headline": "Why Pakistan Established the Defense Industrial Production and Regulatory Authority",
+        "url": "https://thediplomat.com/2027/01/why-pakistan-established-the-defense-industrial-production-and-regulatory-authority/",
+        "category": "ind"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "items": [
       {
@@ -2650,51 +2695,6 @@
       {
         "headline": "Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea",
         "url": "https://www.bbc.co.uk/news/articles/cwe8lp7zy07zo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      }
-    ]
-  },
-  {
-    "date": "2026-10-30",
-    "items": [
-      {
-        "headline": "US inmate Christa Pike says she woke up 'confused and in pain' after failed execution",
-        "url": "https://www.bbc.co.uk/news/articles/ck62ydn7dj9eo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Spain transport minister says he won't resign over high-speed rail disaster",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxj2e5qlxxo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "Crypto giant Binance hit by $6.3bn hack suspected to be largest in history",
-        "url": "https://www.bbc.co.uk/news/articles/cwg7xp8kx4v5o?at_medium=RSS&amp;at_campaign=rss",
-        "category": "hist"
-      },
-      {
-        "headline": "Ceasefire allows evacuation from devastated Russian-occupied Oleshky",
-        "url": "https://www.bbc.co.uk/news/articles/c60me298k1yeo?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "‘Need a Plan B’: Yemenis in Aden prepare for another war as missiles fall",
-        "url": "https://www.aljazeera.com/news/2026/10/30/need-a-plan-b-yemenis-in-aden-prepare-for-another-war-as-missiles-fall?traffic_source=rss",
-        "category": "ind"
-      },
-      {
-        "headline": "The Tropical Parasites in the Cornish Mine",
-        "url": "https://www.historytoday.com/archive/history-matters/tropical-parasites-cornish-mine",
-        "category": "hist"
-      },
-      {
-        "headline": "Prominent Russian newspaper shuts down under pressure from authorities",
-        "url": "https://www.bbc.co.uk/news/articles/cmewepdr109do?at_medium=RSS&amp;at_campaign=rss",
-        "category": "geo"
-      },
-      {
-        "headline": "Can the US Defense Industry Keep Pace with China’s Military Machine?",
-        "url": "https://thediplomat.com/2026/10/can-the-u-s-defense-industry-keep-pace-with-chinas-military-machine/",
         "category": "ind"
       }
     ]
